@@ -16,7 +16,6 @@ ENV/
 .ipynb_checkpoints
 
 # VS Code settings
-.vscode/
 
 # OS files
 .DS_Store
@@ -31,3 +30,5 @@ Thumbs.db
 
 # Ollama/LLM cache (if any)
 ollama_cache/ 
+config.bat
+node_modules

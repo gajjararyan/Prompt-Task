@@ -1,6 +1,7 @@
 # Install updated Ollama wrapper
 # pip install -U langchain langchain-community langchain-ollama pandas openpyxl
 
+import utils.session
 import pandas as pd
 from langchain_ollama import OllamaLLM
 from langchain_core.prompts import ChatPromptTemplate
